@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.verre.clair.archipel",
+      "sha256_cert_fingerprints": [
+        "46:B0:A6:68:54:2B:B5:52:08:F8:28:F9:1B:68:40:1C:CF:9B:C8:A4:50:0A:45:F9:BE:13:49:C3:30:E4:E3:38"
+      ]
+    }
+  }
+]
